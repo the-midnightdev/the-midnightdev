@@ -1,6 +1,4 @@
-# Benson Thomas
-
-I’m a software engineer who builds backend systems and ships small tools.
+I’m Ben a software engineer who builds backend systems and ships small tools.
 
 ### Selected work
 
